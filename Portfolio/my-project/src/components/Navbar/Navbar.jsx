@@ -14,7 +14,7 @@ function Navbar() {
             <Link to='/education' className="text-white hover:text-gray-300">Education</Link>
           </li>
           <li className="mr-6">
-            <a href="#projects" className="text-white hover:text-gray-300">Projects</a>
+           <Link to='/project' className="text-white hover:text-gray-300">Projects</Link> 
           </li>
           <li>
           <Link to='/contact' className="text-white hover:text-gray-300">Contact</Link>
