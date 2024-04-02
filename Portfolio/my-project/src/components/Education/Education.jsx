@@ -3,9 +3,9 @@ import education from './images/edu.jpg';
 
 function Education() {
     return (
-        <div className="text-white bg-gray-800">
+        <div className="min-h-screen bg-gradient-to-r from-blue-600 to-purple-600 text-white">
             <div className="container mx-auto py-8">
-                <div className="max-w-4xl mx-auto flex flex-col lg:flex-row items-center">
+                <div className="max-w-4xl mx-auto flex flex-col lg:flex-row items-center h-full">
                     <div className="lg:w-1/2 lg:pr-8 mb-8 lg:mb-0">
                         <h1 className="text-3xl lg:text-4xl font-bold mb-8">Education</h1>
 
@@ -33,7 +33,6 @@ function Education() {
                         </div>
                     </div>
 
-
                     <img src={education} alt="Education"className="lg:w-1/2 lg:h-auto rounded-lg shadow-lg" style={{ maxWidth: "100%", height: "auto" }}
                     />
                 </div>
@@ -43,4 +42,5 @@ function Education() {
 }
 
 export default Education;
+
 

@@ -3,21 +3,18 @@ import { Link } from 'react-router-dom';
 
 function Navbar() {
   return (
-    <nav className="bg-gray-800 p-4">
-      <div className="container mx-auto">
-        <ul className="flex flex-col md:flex-row md:justify-between md:items-center">
-          <li className="mr-6">
-            <Link to='/' className="text-white hover:text-gray-300">Portfolio</Link>
-          </li>
-          
-          <li className="mr-6">
-            <Link to='/education' className="text-white hover:text-gray-300">Education</Link>
-          </li>
-          <li className="mr-6">
-           <Link to='/project' className="text-white hover:text-gray-300">Projects</Link> 
+    <nav className="bg-gradient-to-r from-blue-600 to-purple-600 py-4">
+      <div className="container mx-auto flex justify-between items-center">
+        <Link to='/' className="text-white text-2xl font-bold hover:text-gray-300">My Portfolio</Link>
+        <ul className="flex flex-col md:flex-row md:items-center md:space-x-6 mt-4 md:mt-0">
+          <li>
+            <Link to='/education' className="mt-6 bg-white text-purple-600 py-2 px-4 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">Education</Link>
           </li>
           <li>
-          <Link to='/contact' className="text-white hover:text-gray-300">Contact</Link>
+            <Link to='/project' className="mt-6 bg-white text-purple-600 py-2 px-4 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">Projects</Link> 
+          </li>
+          <li>
+            <Link to='/contact' className="mt-6 bg-white text-purple-600 py-2 px-4 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">Contact</Link>
           </li>
         </ul>
       </div>
@@ -26,5 +23,9 @@ function Navbar() {
 }
 
 export default Navbar;
+
+
+
+
 
 

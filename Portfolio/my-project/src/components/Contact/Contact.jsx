@@ -6,7 +6,7 @@ import phone from './images/phone.png'
 
 function Contact() {
   return (
-    <div className="bg-gray-800 text-white py-12">
+    <div className="min-h-screen bg-gradient-to-r from-blue-600 to-purple-600 text-white py-12">
       <div className="container mx-auto">
         <div className="flex flex-col items-center justify-center space-y-6">
           <div className="flex items-center">
