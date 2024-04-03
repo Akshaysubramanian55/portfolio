@@ -1,46 +1,64 @@
 import React from "react";
-import education from './images/edu.jpg';
 
 function Education() {
-    return (
-        <div className="min-h-screen bg-gradient-to-r from-blue-600 to-purple-600 text-white">
-            <div className="container mx-auto py-8">
-                <div className="max-w-4xl mx-auto flex flex-col lg:flex-row items-center h-full">
-                    <div className="lg:w-1/2 lg:pr-8 mb-8 lg:mb-0">
-                        <h1 className="text-3xl lg:text-4xl font-bold mb-8">Education</h1>
+  return (
+    <div className="min-h-screen bg-gradient-to-r from-black via-purple-600 to-red-800 text-white">
+      <div className="container mx-auto py-8">
+        <h1 className="text-3xl lg:text-4xl font-bold mb-8 text-center">
+          Education 
+        </h1>
 
-                        <div className="mb-8">
-                            <h2 className="text-xl font-semibold">Mern Stack Development</h2>
-                            <p>Syneffo Solutions</p>
-                        </div>
-
-                        <div className="mb-8">
-                            <h2 className="text-xl font-semibold">Bachelor Of Electronics & Communication</h2>
-                            <p>Adi Shankara Institute Of Engineering & Technology</p>
-                            <p>Kerala Technological University 2019-2023</p>
-                        </div>
-
-                        <div className="mb-8">
-                            <h2 className="text-xl font-semibold">Higher Secondary Education</h2>
-                            <p>Government Higher Secondary School Cheranalloor</p>
-                            <p>Kerala State Board</p>
-                        </div>
-
-                        <div className="mb-8">
-                            <h2 className="text-xl font-semibold">Secondary Education</h2>
-                            <p>S.T Joseph's Public School Thottuva</p>
-                            <p>Central Board Of Secondary Education</p>
-                        </div>
-                    </div>
-
-                    <img src={education} alt="Education"className="lg:w-1/2 lg:h-auto rounded-lg shadow-lg" style={{ maxWidth: "100%", height: "auto" }}
-                    />
-                </div>
+        <div className="max-w-4xl mx-auto">
+          <div className="relative">
+            {/* Green dots */}
+            <div className="mb-8 flex justify-between items-center">
+              <div className="flex flex-col items-center ">
+                <div className="w-6 h-6 flex items-center justify-center bg-green-500 rounded-full"></div>
+                <p className="mt-2 text-center text-white">Mern Stack Development</p> {/* Changed text color to white */}
+              </div>
+              <div className="flex flex-col items-center  ">
+                <div className="w-6 h-6 flex items-center justify-center bg-green-500 rounded-full"></div>
+                <p className="mt-2 text-center text-white">Bachelor Of Electronics & Communication</p> {/* Changed text color to white */}
+              </div>
+              <div className="flex flex-col items-center ">
+                <div className="w-6 h-6 flex items-center justify-center bg-green-500 rounded-full"></div>
+                <p className="mt-2 text-center text-white">Higher Secondary Education</p> {/* Changed text color to white */}
+              </div>
+              <div className="flex flex-col items-center">
+                <div className="w-6 h-6 flex items-center justify-center bg-green-500 rounded-full"></div>
+                <p className="mt-2 text-center text-white">Secondary Education</p> {/* Changed text color to white */}
+              </div>
             </div>
+
+            {/* Text Content */}
+            <div className="mb-8 flex justify-between items-start">
+              <div className="w-1/4 text-center text-white"> {/* Changed text color to white */}
+                <h2 className="text-xl font-semibold mb-2 text-white">Syneffo Solutions</h2> {/* Changed text color to white */}
+              </div>
+              <div className="w-1/4 text-center text-white"> {/* Changed text color to white */}
+                <h2 className="text-xl font-semibold mb-2 text-white">
+                  Adi Shankara Institute Of Engineering & Technology
+                </h2>
+                <p className="text-white">Kerala Technological University 2019-2023</p> {/* Changed text color to white */}
+              </div>
+              <div className="w-1/4 text-center text-white">
+                <h2 className="text-xl font-semibold mb-2 text-white ml-20">
+                  Government Higher Secondary School Cheranalloor
+                </h2>
+                <p className="text-white ml-20">Kerala State Board</p> {/* Changed text color to white */}
+              </div>
+              <div className="w-1/4 text-center text-white">
+                <h2 className="text-xl font-semibold mb-2 text-white ml-20">
+                  S.T Joseph's Public School Thottuva
+                </h2>
+                <p className="text-white ml-20">Central Board Of Secondary Education</p> {/* Changed text color to white */}
+              </div>
+            </div>
+          </div>
         </div>
-    );
+      </div>
+    </div>
+  );
 }
 
 export default Education;
-
-

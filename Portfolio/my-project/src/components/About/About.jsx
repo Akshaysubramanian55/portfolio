@@ -5,7 +5,7 @@ import 'animate.css/animate.min.css';
 
 function About() {
     return (
-        <div className="min-h-screen bg-gradient-to-r from-blue-600 to-purple-600">
+        <div className="min-h-screen bg-gradient-to-r from-black via-purple-600 to-red-800">
             <Navbar />
 
             <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-between h-full">

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 function Navbar() {
   return (
-    <nav className="bg-gradient-to-r from-blue-600 to-purple-600 py-4">
+    <nav className="bg-gradient-to-r from-black via-purple-600 to-red-800 py-4">
       <div className="container mx-auto flex justify-between items-center">
         <Link to='/' className="text-white text-2xl font-bold hover:text-gray-300">My Portfolio</Link>
         <ul className="flex flex-col md:flex-row md:items-center md:space-x-6 mt-4 md:mt-0">

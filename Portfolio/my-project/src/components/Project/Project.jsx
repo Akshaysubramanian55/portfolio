@@ -15,7 +15,7 @@ function Project() {
     };
 
     return (
-        <div className="bg-gradient-to-r from-blue-600 to-purple-600 min-h-screen flex justify-center items-center">
+        <div className="bg-gradient-to-r from-black via-purple-600 to-red-800 min-h-screen flex justify-center items-center">
             <div className="max-w-6xl mx-auto flex flex-col gap-4">
                 <div className="border rounded-md overflow-hidden bg-white shadow-md">
                     <div className="bg-gray-200 p-4 flex justify-between items-center cursor-pointer" onClick={() => toggleExpand(0)}>
