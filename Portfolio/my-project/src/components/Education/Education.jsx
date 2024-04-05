@@ -30,19 +30,19 @@ function Education() {
 
             <div className="mb-8 flex justify-between items-start">
 
-              <div className="w-1/4 text-center text-white">
+              <div className="w-1/3 text-center text-white">
                 <h2 className="text-xl font-semibold mb-2 text-white">
                   Adi Shankara Institute Of Engineering & Technology
                 </h2>
                 <p className="text-white">Kerala Technological University 2019-2023</p>
               </div>
-              <div className="w-1/4 text-center text-white">
+              <div className="w-1/3 text-center text-white">
                 <h2 className="text-xl font-semibold mb-2 text-white ml-20">
                   Government Higher Secondary School Cheranalloor
                 </h2>
                 <p className="text-white ml-20">Kerala State Board</p>
               </div>
-              <div className="w-1/4 text-center text-white">
+              <div className="w-1/3 text-center text-white">
                 <h2 className="text-xl font-semibold mb-2 text-white ml-20">
                   S.T Joseph's Public School Thottuva
                 </h2>
@@ -50,12 +50,7 @@ function Education() {
               </div>
             </div>
           </div>
-          <div className="flex flex-col items-center mt-8">
-            <h1 className="text-2xl font-semibold mb-2 text-white">INTERNSHIPS</h1>
-            <p className="text-white">6 Month Course and internship</p>
-            <p className="text-white">Mern Stack Development</p>
-            <p className="text-white">Syneffo Solution</p>
-          </div>
+          
         </div>
       </div>
     </div>

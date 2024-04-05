@@ -25,6 +25,9 @@ function Contact() {
       .then((result) => {
         console.log("email send");
         console.log(result.text);
+        alert("message sent")
+        
+        window.location.reload();
       }, (error) => {
         console.log("email not send");
         console.log(error.text);
