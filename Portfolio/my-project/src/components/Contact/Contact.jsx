@@ -35,7 +35,7 @@ function Contact() {
   }
 
   return (
-    <section className="min-h-screen contact bg-gradient-to-r from-black via-purple-600 to-red-800 text-white py-12">
+    <section className="min-h-screen contact bg-black text-white py-12">
       <div className="container mx-auto">
         <div className="contact-header mb-8 text-center">
           <h3 id="co-title" className="text-lg font-semibold">Contact Me</h3>

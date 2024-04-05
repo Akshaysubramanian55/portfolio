@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "../Navbar/Navbar";
-import Akshay from './Images/AKSHAY.png';
+import Akshay from './Images/akshay.jpg';
 import { Link } from 'react-router-dom';
 import Html from './Images/Html.png';
 import Css from './Images/Css.jpeg';
@@ -13,17 +13,19 @@ import 'animate.css/animate.min.css';
 
 function About() {
     return (
-        <div className="min-h-screen bg-gradient-to-r from-black via-purple-600 to-red-800">
+        <div className="min-h-screen bg-black">
             <Navbar />
 
             <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-between h-full">
                 <div className="lg:mr-20">
                     <div className="lg:hidden mb-6 text-center animate__animated animate__fadeInLeft">
-                        <img src={Akshay} alt="Akshaypic" className="h-48 w-48 mx-auto" />
+                        <img src={Akshay} alt="Akshaypic" className="h-48 w-48 mx-auto rounded-full" />
                     </div>
                     <div className="hidden lg:block animate__animated animate__fadeInLeft">
-                        <img src={Akshay} alt="Akshaypic" className="h-106 w-96 mt-10 mx-auto " />
+                        <img src={Akshay} alt="Akshaypic" className="h-106 w-96 mt-10 mx-auto rounded-full" /> {/* Change here */}
                     </div>
+
+
                 </div>
 
 
