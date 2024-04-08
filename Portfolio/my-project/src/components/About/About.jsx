@@ -2,12 +2,19 @@ import React, { useState, useEffect } from "react";
 import Navbar from "../Navbar/Navbar";
 import { Link } from 'react-router-dom';
 import Akshay from './Images/akshay.jpg';
-import { FaLinkedin, FaGithub, FaInstagram } from 'react-icons/fa';
+import { FaLinkedin, FaGithub } from 'react-icons/fa';
 import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaDatabase } from 'react-icons/fa';
 import 'animate.css/animate.min.css';
-import jsPDF from 'jspdf';
+import Resumepdf from './Images/resumeakshay.pdf'
 
 function About() {
+
+    const [linkedinUsername, setLinkedinUsername] = useState("akshay-subramanian"); 
+    const downloadResume = () => {
+        window.open(Resumepdf, '_blank');
+    };
+
+
     const [score, setScore] = useState(0);
     const [showGame, setShowGame] = useState(true);
     const [position, setPosition] = useState({ x: 50, y: 50 });
@@ -39,16 +46,7 @@ function About() {
         }
     };
 
-    const downloadResume = () => {
-        // Create a new jsPDF instance
-        const doc = new jsPDF();
-
-        // Add content to the PDF
-        doc.text("Resume content goes here", 10, 10);
-
-        // Save the PDF
-        doc.save("resume.pdf");
-    };
+    
 
     return (
         <div className="min-h-screen bg-black" onMouseMove={handleMouseMove} onClick={handleClick}>
@@ -70,9 +68,9 @@ function About() {
 
                     <div className="flex justify-center lg:justify-start animate__animated animate__fadeInLeft animate__delay-2s">
                         <div className="flex mt-4 ">
-                            <a href="https://in.linkedin.com/" className="text-blue-500 mr-4"><FaLinkedin className="w-10 h-10" /></a>
-                            <a href="https://github.com/" className="text-blue-500 mr-4"><FaGithub className="w-10 h-10" /></a>
-                            <a href="https://www.instagram.com/accounts/login/" className="text-blue-500"><FaInstagram className="w-10 h-10" /></a>
+                            <a href={`https://www.linkedin.com/in/${linkedinUsername}`} className="text-blue-500 mr-4"><FaLinkedin className="w-10 h-10" /></a>                           
+                             <a href="https://github.com/Akshaysubramanian55" className="text-blue-500 mr-4"><FaGithub className="w-10 h-10" /></a>
+                            
                         </div>
                     </div>
                     <div>

@@ -70,9 +70,9 @@ function Contact() {
             <div>
               <h3 className="text-lg font-semibold">Find Me On</h3>
               <div className="flex space-x-4 mt-2">
-                <a href="https://in.linkedin.com/" className="text-blue-500"><FaLinkedin className="w-6 h-6" /></a>
+                <a href="https://www.linkedin.com/in/akshay-subramanian" className="text-blue-500"><FaLinkedin className="w-6 h-6" /></a>
                 <a href="https://github.com/" className="text-blue-500"><FaGithub className="w-6 h-6" /></a>
-                <a href="https://www.instagram.com/accounts/login/" className="text-blue-500"><FaInstagram className="w-6 h-6" /></a>
+               
               </div>
             </div>
           </div>
