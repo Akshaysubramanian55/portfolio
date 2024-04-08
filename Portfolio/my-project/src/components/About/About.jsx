@@ -5,7 +5,7 @@ import Akshay from './Images/akshay.jpg';
 import { FaLinkedin, FaGithub } from 'react-icons/fa';
 import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaDatabase } from 'react-icons/fa';
 import 'animate.css/animate.min.css';
-import Resumepdf from './Images/resumeakshay.pdf'
+import Resumepdf from './Images/akshayresume.pdf'
 
 function About() {
 
