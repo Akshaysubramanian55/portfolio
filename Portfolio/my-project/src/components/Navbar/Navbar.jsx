@@ -14,12 +14,16 @@ function Navbar() {
             <Link to='/project' className="mt-6 bg-white text-purple-600 py-2 px-4 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">Projects</Link> 
           </li>
           <li>
+            <Link to='/experience' className="mt-6 bg-white text-purple-600 py-2 px-4 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">Experience</Link>
+          </li>
+          <li>
             <Link to='/contact' className="mt-6 bg-white text-purple-600 py-2 px-4 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">Contact</Link>
           </li>
         </ul>
         <div className="md:hidden flex flex-col">
           <Link to='/education' className="mt-2 text-white hover:text-gray-300"> Education & Internship</Link>
           <Link to='/project' className="mt-2 text-white hover:text-gray-300">Projects</Link>
+          <Link to='/experience' className="mt-2 text-white hover:text-gray-300">Experience</Link>
           <Link to='/contact' className="mt-2 text-white hover:text-gray-300">Contact</Link>
         </div>
       </div>
@@ -28,9 +32,3 @@ function Navbar() {
 }
 
 export default Navbar;
-
-
-
-
-
-
