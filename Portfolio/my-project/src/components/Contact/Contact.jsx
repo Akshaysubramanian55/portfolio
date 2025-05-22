@@ -3,6 +3,7 @@ import { FaLinkedin, FaGithub } from 'react-icons/fa';
 import emailjs from 'emailjs-com';
 import Swal from 'sweetalert2';
 import Navbar from "../Navbar/Navbar";
+
 function Contact() {
   const [formData, setFormData] = useState({
     name: "",
@@ -15,11 +16,6 @@ function Contact() {
 
   function handleChange(e) {
     const { name, value } = e.target;
-
-    // Debugging log to see the changes
-    console.log("Field changed:", name, value);
-
-    // Correctly update state without mutation
     setFormData(prevState => ({
       ...prevState,
       [name]: value
@@ -28,8 +24,6 @@ function Contact() {
 
   function sendEmail(e) {
     e.preventDefault();
-
-    // Form validation to ensure all fields are filled out
     if (!formData.name || !formData.email || !formData.subject || !formData.message) {
       Swal.fire({
         icon: 'error',
@@ -41,7 +35,6 @@ function Contact() {
 
     setIsSubmitting(true);
 
-    // Use formData to send the email
     emailjs.send('service_q388qxm', 'template_2zz523l', {
       name: formData.name,
       email: formData.email,
@@ -49,7 +42,6 @@ function Contact() {
       message: formData.message
     }, 'gfAkgIhxc_2S7ZzB5')
       .then((result) => {
-        console.log("Email sent successfully:", result.text);
         Swal.fire({
           icon: 'success',
           title: 'Success!',
@@ -63,7 +55,6 @@ function Contact() {
         });
         setIsSubmitting(false);
       }, (error) => {
-        console.log("Failed to send email:", error.text);
         Swal.fire({
           icon: 'error',
           title: 'Error!',
@@ -76,105 +67,106 @@ function Contact() {
   return (
     <div>
       <Navbar />
-      <section className="min-h-screen contact bg-black text-white py-12">
-        <div className="container mx-auto">
-          <div className="contact-header mb-8 text-center">
-            <h3 id="co-title" className="text-lg font-semibold">Contact Me</h3>
-            <h1 id="co-text" className="text-2xl lg:text-4xl font-bold">Reach out for a new project or to say hello</h1>
+      <section className="min-h-screen bg-gradient-to-b from-gray-900 to-black shadow-lg text-white py-16">
+        <div className="container mx-auto px-6 lg:px-16">
+          <div className="contact-header text-center mb-12">
+            <h3 className="text-lg font-semibold uppercase tracking-widest">Contact Me</h3>
+            <h1 className="text-3xl lg:text-5xl font-extrabold text-white">Reach out for a new project or to say hello</h1>
           </div>
 
           <div className="flex flex-col md:flex-row justify-center items-center space-y-8 md:space-y-0 md:space-x-8">
-            <div className="contact-form bg-white p-6 rounded-md shadow-lg w-full md:w-1/2">
-              <h3 id="form-title" className="text-lg font-semibold mb-4">Send me a message</h3>
+            {/* Contact Form Section */}
+            <div className="contact-form bg-white p-8 rounded-lg shadow-2xl w-full md:w-1/2">
+              <h3 className="text-2xl font-semibold text-gray-800 mb-6">Send me a message</h3>
               <form onSubmit={sendEmail}>
-                <div className="form-field mb-4">
-                  <label htmlFor="name" className="text-black">Your Name</label>
+                <div className="form-field mb-6">
+                  <label htmlFor="name" className="block text-sm text-gray-600">Your Name</label>
                   <input
                     name="name"
                     type="text"
                     id="name"
                     placeholder="Your Name"
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:border-blue-400 text-black"
+                    className="w-full px-4 py-2 mt-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-black"
                     value={formData.name}
                     onChange={handleChange}
                     required
                   />
                 </div>
-                <div className="form-field mb-4">
-                  <label htmlFor="email" className="text-black">Your Email</label>
+                <div className="form-field mb-6">
+                  <label htmlFor="email" className="block text-sm text-gray-600">Your Email</label>
                   <input
                     name="email"
                     type="email"
                     id="email"
                     placeholder="Your Email"
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:border-blue-400 text-black"
+                    className="w-full px-4 py-2 mt-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-black"
                     value={formData.email}
                     onChange={handleChange}
                     required
                   />
                 </div>
-                <div className="form-field mb-4">
-                  <label htmlFor="subject" className="text-black">Subject</label>
+                <div className="form-field mb-6">
+                  <label htmlFor="subject" className="block text-sm text-gray-600">Subject</label>
                   <input
                     name="subject"
                     type="text"
                     id="subject"
                     placeholder="Subject"
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:border-blue-400 text-black"
+                    className="w-full px-4 py-2 mt-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-black"
                     value={formData.subject}
                     onChange={handleChange}
                     required
                   />
                 </div>
-                <div className="form-field mb-4">
-                  <label htmlFor="message" className="text-black">Your Message</label>
+                <div className="form-field mb-6">
+                  <label htmlFor="message" className="block text-sm text-gray-600">Your Message</label>
                   <textarea
                     name="message"
                     id="message"
                     placeholder="Your Message"
-                    className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:border-blue-400 text-black"
+                    className="w-full px-4 py-2 mt-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-black"
                     value={formData.message}
                     onChange={handleChange}
                     required
                   />
                 </div>
                 <input
-                  id="form-btn"
                   type="submit"
                   value={isSubmitting ? "Sending..." : "Send"}
-                  className="bg-blue-500 hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-md cursor-pointer"
+                  className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-md cursor-pointer transition-all disabled:bg-gray-400"
                   disabled={isSubmitting}
                 />
               </form>
             </div>
 
-            <div className="contact-info bg-white p-6 rounded-md shadow-lg w-full md:w-5/12">
-              <div className="mb-4">
-                <h3 className="text-lg font-semibold text-black">Email Me At</h3>
-                <a href="mailto:akshaysubramanian55@gmail.com" className="text-blue-500">akshaysubramanian@gmail.com</a>
+            {/* Contact Information Section */}
+            <div className="contact-info bg-white p-8 rounded-lg shadow-2xl w-full md:w-5/12">
+              <div className="mb-6">
+                <h3 className="text-2xl font-semibold text-gray-800">Email Me At</h3>
+                <a href="mailto:akshaysubramanian55@gmail.com" className="text-blue-500 text-lg">akshaysubramanian55@gmail.com</a>
               </div>
-              <div className="mb-4">
-                <h3 className="text-lg font-semibold text-black">Call Me At</h3>
-                <p className="text-blue-500">+91-8606570103</p>
+              <div className="mb-6">
+                <h3 className="text-2xl font-semibold text-gray-800">Call Me At</h3>
+                <p className="text-blue-500 text-lg">+91-8606570103</p>
               </div>
               <div>
-                <h3 className="text-lg font-semibold">Find Me On</h3>
-                <div className="flex space-x-4 mt-2">
+                <h3 className="text-2xl font-semibold text-gray-800">Find Me On</h3>
+                <div className="flex space-x-6 mt-4">
                   <a
                     href="https://www.linkedin.com/in/akshay-subramanian"
-                    className="text-blue-500"
                     target="_blank"
                     rel="noopener noreferrer"
+                    className="text-blue-500"
                   >
-                    <FaLinkedin className="w-6 h-6" />
+                    <FaLinkedin className="w-8 h-8" />
                   </a>
                   <a
                     href="https://github.com/Akshaysubramanian55"
-                    className="text-blue-500"
                     target="_blank"
                     rel="noopener noreferrer"
+                    className="text-blue-500"
                   >
-                    <FaGithub className="w-6 h-6" />
+                    <FaGithub className="w-8 h-8" />
                   </a>
                 </div>
               </div>
