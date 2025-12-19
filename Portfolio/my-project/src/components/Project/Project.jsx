@@ -33,6 +33,18 @@ function Projects() {
     },
     {
       id: 1,
+      title: "Bargain Market",
+      shortDescription: "Helps Seller to add product and buyer to buy product after bargain",
+      description: "Designed and developed Full-stack platform for real-time agricultural price negotiation with AI pricing and multi role dashboards",
+      tags: [ "Nodejs", "MongoDb", "React"],
+      images: [],
+      hasRepo: true,
+      repoUrl: "https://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@github.com/Akshaysubramanian55/marketbargain.git",
+      category: "Mern",
+      featured: false
+    },
+    {
+      id: 2,
       title: "Solar Tracker",
       shortDescription: "IoT solution for optimizing solar panel efficiency",
       description: "Developed a solar tracker system to maximize energy production by optimizing solar panel alignment with the sun. Enhanced efficiency and energy output through innovative design and real-time tracking mechanisms. The system uses light sensors to determine the optimal angle for solar panels and adjusts their position automatically throughout the day.",
@@ -44,7 +56,7 @@ function Projects() {
       featured: false
     },
     {
-      id: 2,
+      id: 3,
       title: "E-Commerce Website",
       shortDescription: "Full-stack online shopping platform",
       description: "Built an E-Commerce website from scratch using technologies including React, Node.js, and MongoDB. This project demonstrates my ability to independently plan, execute, and deliver a complex web application while showcasing proficiency in both front-end and back-end development. Features include product browsing, adding items to the cart, placing orders, and allowing sellers to add new products.",
